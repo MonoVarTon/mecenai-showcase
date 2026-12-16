@@ -16,14 +16,17 @@ output{display:block;padding:22px 0 0;border-top:1px solid #42606a;margin-top:20
 #sample p{margin-bottom:0}.grid{grid-template-columns:repeat(3,1fr)}.grid article{min-width:0}.grid p{margin-bottom:0}
 code{overflow-wrap:anywhere}h1{font-size:clamp(43px,5.2vw,78px)}
 @media(max-width:870px){.hero,.grid{grid-template-columns:1fr;gap:26px}}
+#invoice{border:1px solid #78e1e1;border-radius:10px;padding:12px 16px;text-decoration:none;color:#86eded;font-weight:600}
+#invoice:hover,#invoice:focus-visible{background:#1c393f}
+@media(max-width:540px){.actions a{width:100%;text-align:center;box-sizing:border-box}}
 </style></head>
 <body><header><a class="logo" href="../"><span>369</span> Mecenai</a><nav><a href="#package">Package</a><a href="../#plans">All plans</a><a href="https://github.com/MonoVarTon/mecenai-showcase">GitHub ↗</a></nav></header>
 <main>
 <section class="hero"><div><small>Developer &nbsp; / &nbsp; Python 3.12 · stdio</small>
 <h1>Give your MCP client an <em>art catalogue.</em></h1>
 <p>Let people search works by title or series. Show a price, keep it on request or mark the piece as sold. Your local JSON files set the rules.</p>
-<div class="actions"><a id="order" class="cta" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20USD%20160&amp;body=Hello%2C%20I%20would%20like%20to%20order%20Mecenai%20Developer.%0D%0AOperating%20system%3A%20%0D%0AMCP%20client%3A%20">Request Developer · $160</a><a href="#package">What's included ↓</a></div>
-<p class="note" id="status">One-time purchase in USD. Request by email. We’ll check your setup and confirm the purchase details before you pay. Clicking the button won’t charge you.</p><p><a href="./help/">Payment problem? Get help →</a></p></div>
+<div class="actions"><a id="order" class="cta" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20USD%20160&amp;body=Hello%2C%20I%20would%20like%20to%20order%20Mecenai%20Developer.%0D%0AOperating%20system%3A%20%0D%0AMCP%20client%3A%20">Request Developer · $160</a><a id="invoice" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20Invoice%20request%20%7C%20USD%20160&amp;body=Hello%2C%20please%20send%20a%20PayPal%20invoice%20for%20Mecenai%20Developer.%0D%0AStudio%20name%3A%20%0D%0ABilling%20email%3A%20">Request an invoice by email</a></div>
+<p class="note" id="status">One-time purchase in USD. Both options open an email draft. For a studio invoice, include your business name and billing email. No payment is taken here.</p><p><a href="./help/">Payment problem? Get help →</a></p></div>
 <div id="sample"><small>Interactive example · 3 sculptures</small>
 <p>Choose a work to preview its price rule.</p>
 <button aria-pressed="true" data-id="tidal-form" data-price="€2,800">Tidal Form<span>Bronze</span></button>
@@ -49,14 +52,20 @@ buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
 document.querySelector('output').textContent=b.dataset.price;
 document.getElementById('call').textContent='get_price_rule("'+b.dataset.id+'")';
 });
-const checkout='https://mecenai-sales.shaman102418.workers.dev';
+const checkout='https://mecenai-sales-live.shaman102418.workers.dev';
 fetch(checkout+'/health',{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)})
 .then(r=>r.ok?r.json():null).then(data=>{
  if(data?.checkout!=='open'||!/^\d+\.\d+\.\d+$/.test(data.version||''))return;
- document.getElementById('delivery').textContent='After payment is confirmed, download the ZIP from your order page. We also send a private link to your PayPal email. It expires after 24 hours. Keep your order reference for support.';
+ document.getElementById('delivery').textContent='Direct buyers can download the ZIP on the confirmation page. For direct purchases, we also email a private link to your PayPal address. For invoices, the link goes only to the billing email after full payment. It expires after 24 hours. Keep your order reference for support.';
  const order=document.getElementById('order');
  order.href=checkout+'/';
- order.textContent='Continue to checkout · $160';
- document.getElementById('status').textContent='One-time purchase in USD. Review your order and confirm payment through PayPal.';
+ order.textContent='Buy with PayPal · $160';
+ const invoice=document.getElementById('invoice');
+ if(data.invoice==='open'){
+   invoice.href=checkout+'/invoice';
+   invoice.textContent='Request a PayPal invoice';
+ }
+
+ document.getElementById('status').textContent='One-time purchase in USD. Pay directly or request a studio invoice. Choose one option per order.';
 }).catch(()=>{});
 </script></body></html>
