@@ -14,7 +14,7 @@ A privately delivered Python MCP server for a local stdio client, dependency lis
 
 ## First run
 
-1. Extract the package and follow the [Windows, macOS or Linux instructions](INSTALL.md). Use a fresh virtual environment. Set the tenant directory and demo slug before starting the server.
+1. Extract the package and follow the [Windows, macOS or Linux instructions](INSTALL.md). On Windows with Python 3.12, run `py -3.12 start.py` in the extracted folder to set up the demo and generate a client configuration.
 2. Configure the client to launch the interpreter in that environment. An idle terminal is normal for stdio.
 3. Run the following checks against the fictional catalogue before using your own records.
 
@@ -32,6 +32,6 @@ Read `catalog://artist` for the catalogue without price rules. The sample contac
 
 ---
 
-[Email hello@mecenai.app](https://monovarton.github.io/mecenai-showcase/developer/?ref=github) · [Compare all four packages](../README.md#which-option-fits-your-project)
+[Email hello@mecenai.app](mailto:hello@mecenai.app?subject=Mecenai%20Developer) · [Compare all four packages](../README.md#which-option-fits-your-project)
 
 Hosting, AI usage and ongoing support are separate.

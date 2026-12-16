@@ -2,7 +2,13 @@
 
 This guide covers the Python stdio package. It uses a fictional artist and a local catalogue. A website widget, hosting and a live contact destination require separate setup.
 
-## Start in the extracted folder
+## Windows x64 quick start
+
+In the Developer package with start.py, run `py -3.12 start.py` from the extracted folder. This creates .venv, checks the pinned dependency hashes, runs the sample and prints an MCP configuration. Copy just the mecenai entry into a compatible client. Keep the existing settings for any other servers.
+
+Expect a PASS line with five tools and EUR 2,800. Check your own catalogue with `.\.venv\Scripts\python.exe check.py --validate` after selecting its parent directory and slug. Demo contact delivery is disabled. macOS and Linux remain experimental.
+
+## Manual setup in the extracted folder
 
 Use Python 3.12. Create an isolated environment and install the dependencies.
 
@@ -13,7 +19,7 @@ python -m venv .venv
 On Windows PowerShell run
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install --require-hashes --only-binary=:all: -r windows312.lock
 $env:MECENAI_TENANTS_DIR = (Resolve-Path examples/tenants).Path
 $env:MECENAI_TENANT = "atelier-demo"
 .\.venv\Scripts\python.exe mcp_server.py

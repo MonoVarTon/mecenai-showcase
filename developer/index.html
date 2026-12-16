@@ -47,4 +47,13 @@ buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
 document.querySelector('output').textContent=b.dataset.price;
 document.getElementById('call').textContent='get_price_rule("'+b.dataset.id+'")';
 });
+const checkout='https://mecenai-sales.shaman102418.workers.dev';
+fetch(checkout+'/health',{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)})
+.then(r=>r.ok?r.json():null).then(data=>{
+ if(data?.checkout!=='open')return;
+ const order=document.getElementById('order');
+ order.href=checkout+'/';
+ order.textContent='Continue to checkout · $160';
+ document.getElementById('status').textContent='One-time purchase in USD. Review your order and confirm payment through PayPal.';
+}).catch(()=>{});
 </script></body></html>
