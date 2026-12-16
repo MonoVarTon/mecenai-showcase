@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src blob:; base-uri 'none'; form-action 'none'">
+<title>Payment help · Mecenai Developer</title>
+<style>
+*{box-sizing:border-box}body{background:#0c1419;color:#f4f2eb;font:17px/1.55 system-ui;margin:0}
+main{max-width:680px;margin:auto;padding:40px 20px 80px}a,small{color:#78e1e1}h1{font:normal clamp(36px,6vw,54px)/1.1 Georgia;margin:24px 0 16px}
+aside{border-left:3px solid #e9ad81;padding:6px 16px;background:#241f1e;color:#ffd9be}
+label{display:block;margin:22px 0 6px;font-weight:600}p,span{color:#b8cbd1;font-weight:400}
+input,textarea,select,button{font:inherit;padding:12px;border:1px solid #46616b;border-radius:9px;color:inherit;background:#15272f;width:100%;min-width:0}
+button{font-weight:bold;cursor:pointer;color:#102327;background:#78e1e1;margin-top:14px}
+button:disabled{opacity:.5}#remove{background:transparent;color:#78e1e1}
+canvas{max-width:100%;margin-top:12px}#notice{color:#ffd9be}summary{cursor:pointer;color:#78e1e1}
+</style></head><body><main>
+<a href="../">← Mecenai Developer</a>
+<h1>Payment help</h1>
+<aside>If PayPal shows a pending or completed payment, or you’re unsure, please don’t pay again. We can check your order.</aside>
+<label for="stage">Where did you get stuck?</label>
+<select id="stage"><option>Opening PayPal</option><option>PayPal approval</option><option>Payment declined</option><option>Payment status unclear</option><option>Download or receipt missing</option><option>Refund</option><option>Other</option></select>
+<label for="ref">Mecenai order reference <span>· optional</span></label>
+<input id="ref" autocomplete="off" maxlength="36" placeholder="Reference shown at checkout">
+<label for="reason">What happened?</label>
+<textarea id="reason" rows="4" maxlength="800" placeholder="Include the error message, approximate time and time zone."></textarea>
+<label for="file">Screenshot <span>· optional</span></label>
+<p>Crop to the error first. Hide personal details, card numbers, passwords, codes and links. Use PNG, JPEG or WebP up to 5 MB.</p>
+<input id="file" type="file" accept="image/png,image/jpeg,image/webp">
+<canvas id="preview" hidden></canvas><button id="remove" hidden>Remove screenshot</button>
+<p>The form works on your device. Open the saved draft in a compatible email app, review it and send it to <strong>hello@mecenai.app</strong>. Nothing is sent automatically.</p>
+<button id="draft">Save email draft (.eml)</button>
+<p id="notice" role="status"></p>
+<details><summary>Using webmail or having trouble with the draft?</summary>
+<p>Write to hello@mecenai.app with the subject “Mecenai Developer payment help”. Paste the details and attach the cropped screenshot yourself.</p>
+<button id="copy">Copy details</button>
+</details>
+<noscript>Enable JavaScript for drafts or email hello@mecenai.app directly.</noscript>
+</main><script src="draft.js"></script></body></html>
