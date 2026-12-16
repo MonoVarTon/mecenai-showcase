@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mecenai Developer · A local art catalogue for MCP · $160</title>
+<meta name="description" content="Run a local Python MCP server with your own catalogue. Try three artwork pricing rules and check what comes in the Developer package.">
+<link rel="stylesheet" href="../style.css">
+<style>
+.hero{grid-template-columns:1fr 1fr;gap:6%;padding:clamp(42px,6vw,86px) 0}
+#sample{background:linear-gradient(145deg,#192d33,#101c23);padding:clamp(16px,3vw,40px);border:1px solid #3d5459;border-radius:20px}
+#sample button{width:100%;font:inherit;text-align:left;border:1px solid transparent;color:#d6e2e5;background:transparent;display:flex;align-items:center;gap:12px;margin-top:8px;cursor:pointer;padding:12px}
+#sample button::before{content:"";width:15px;height:15px;border:1px solid #90a8ac;border-radius:50%;flex-shrink:0}
+#sample button[aria-pressed=true]{background:#1d393d;border-color:#78e1e1;color:white}
+#sample button[aria-pressed=true]::before{background:#78e1e1;box-shadow:inset 0 0 0 3px #1d393d}
+#sample button span{margin-left:auto;font-size:14px;color:#c2d4da}
+output{display:block;padding:22px 0 0;border-top:1px solid #42606a;margin-top:20px;color:#ffd39d;font:clamp(28px,3vw,44px)/1.2 Georgia,serif}
+#sample code{display:block;color:#9cc9cd;overflow-wrap:anywhere;font-size:14px;margin:18px 0}
+#sample p{margin-bottom:0}.grid{grid-template-columns:repeat(3,1fr)}.grid article{min-width:0}.grid p{margin-bottom:0}
+code{overflow-wrap:anywhere}h1{font-size:clamp(43px,5.2vw,78px)}
+@media(max-width:870px){.hero,.grid{grid-template-columns:1fr;gap:26px}}
+</style></head>
+<body><header><a class="logo" href="../"><span>369</span> Mecenai</a><nav><a href="#package">Package</a><a href="../#plans">All plans</a><a href="https://github.com/MonoVarTon/mecenai-showcase">GitHub ↗</a></nav></header>
+<main>
+<section class="hero"><div><small>Developer &nbsp; / &nbsp; Python 3.12 · stdio</small>
+<h1>Give your MCP client an <em>art catalogue.</em></h1>
+<p>Let people search works by title or series. Show a price, keep it on request or mark the piece as sold. Your local JSON files set the rules.</p>
+<div class="actions"><a id="order" class="cta" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20USD%20160&amp;body=Hello%2C%20I%20would%20like%20to%20order%20Mecenai%20Developer.%0D%0AOperating%20system%3A%20%0D%0AMCP%20client%3A%20">Request Developer · $160</a><a href="#package">What's included ↓</a></div>
+<p class="note" id="status">One-time purchase in USD. Orders open by email. No charge when you click. We confirm compatibility and payment details before you pay.</p></div>
+<div id="sample"><small>Interactive example · 3 sculptures</small>
+<p>Choose a work to preview its price rule.</p>
+<button aria-pressed="true" data-id="tidal-form" data-price="€2,800">Tidal Form<span>Bronze</span></button>
+<button aria-pressed="false" data-id="quiet-stone" data-price="Price on request">Quiet Stone<span>Marble</span></button>
+<button aria-pressed="false" data-id="salt-wind" data-price="Sold">Salt Wind<span>Bronze</span></button>
+<code id="call">get_price_rule("tidal-form")</code><output aria-live="polite">€2,800</output>
+<p class="note">Fictional catalogue. This preview runs in your browser. No artwork is for sale here.</p></div></section>
+<section id="package"><small>Inside the download</small><h2>From ZIP to first query</h2>
+<div class="grid"><article><small>01 / Install</small><p>Extract the Python source and sample catalogue. On Windows x64 with Python 3.12, run <code>py -3.12 start.py</code>. Internet access is needed for dependencies.</p></article>
+<article><small>02 / Connect</small><p>Review the test results and copy the generated server entry into a compatible MCP client. Check five tools and the catalogue resource.</p></article>
+<article><small>03 / Adapt</small><p>Copy the sample profile, edit the works and validate the files. Viewing requests need a compatible HTTPS endpoint and are disabled in the sample.</p></article></div>
+<p>Tested locally on Windows x64 with Python 3.12 and the MCP SDK. Other operating systems and desktop clients require separate checks.</p>
+<details><summary>What does the $160 cover?</summary><p>A privately delivered package with the local server, demo data, installer, diagnostic checks, setup guide and MIT notice. Hosting, the web cabinet, AI credits, website integration and custom support are separate.</p></details>
+<details><summary>Can I try the checks with my own catalogue?</summary><p>Start with one public record. Keep private notes out of public text fields. See the <a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/docs/Catalogue.md">catalogue fields</a> and the <a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/docs/Developer.md">tool checklist</a>.</p></details>
+<details><summary>How do I follow new releases?</summary><p>On <a href="https://github.com/MonoVarTon/mecenai-showcase">GitHub</a>, choose Watch, Custom, then Releases. Public release notes are separate from private downloads.</p></details>
+</section></main><footer><a href="mailto:hello@mecenai.app">hello@mecenai.app</a><a href="../">Mecenai · 369 Aether</a></footer>
+<script>
+const buttons=document.querySelectorAll('#sample button');
+buttons.forEach(b=>b.onclick=()=>{
+buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+document.querySelector('output').textContent=b.dataset.price;
+document.getElementById('call').textContent='get_price_rule("'+b.dataset.id+'")';
+});
+</script></body></html>

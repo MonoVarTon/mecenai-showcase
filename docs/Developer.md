@@ -6,7 +6,7 @@
 
 Python package, fictional catalogue and setup guide.
 
-[Request a Developer quote](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Developer%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Developer%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) · [How ordering works](Ordering.md)
+[Explore the package](https://monovarton.github.io/mecenai-showcase/developer/?ref=github) · [How ordering works](Ordering.md)
 
 ## What arrives
 
@@ -32,6 +32,6 @@ Read `catalog://artist` for the catalogue without price rules. The sample contac
 
 ---
 
-[Email hello@mecenai.app](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Developer%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Developer%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) · [Compare all four packages](../README.md#which-option-fits-your-project)
+[Email hello@mecenai.app](https://monovarton.github.io/mecenai-showcase/developer/?ref=github) · [Compare all four packages](../README.md#which-option-fits-your-project)
 
 Hosting, AI usage and ongoing support are separate.

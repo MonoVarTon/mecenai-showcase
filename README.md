@@ -4,6 +4,8 @@
 
 **“What do you have from Silent Lights?”** A collector asks on an artist’s website. The concierge finds works in the series, shows details and links back to the paintings. If the collector wants a viewing, the studio handles the conversation and confirms the appointment.
 
+[**Developer · $160 · Explore the local MCP package →**](https://monovarton.github.io/mecenai-showcase/developer/?ref=github)
+
 [**Try it on budzko.art ↗**](https://budzko.art/) · [**Watch the 71-second walkthrough**](https://monovarton.github.io/mecenai-showcase/#film) · [**Request a quote**](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20project%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20project%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A)
 
 Open **Ask about a painting** on Katsiaryna Budzko’s site and try the question above. This is a working studio. Please send contact requests only for genuine enquiries.
@@ -14,7 +16,7 @@ Open **Ask about a painting** on Katsiaryna Budzko’s site and try the question
 
 | One-time delivery | Scope | USD | Next step |
 | --- | --- | ---: | --- |
-| [**Developer**](docs/Developer.md) | Python package, fictional catalogue and setup guide | $160 | [Ask about Developer](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Developer%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Developer%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
+| [**Developer**](docs/Developer.md) | Python package, fictional catalogue and setup guide | $160 | [Explore Developer](https://monovarton.github.io/mecenai-showcase/developer/?ref=github) |
 | [**Artist**](docs/Artist.md) | One profile, one site, up to 100 prepared records | $780 | [Ask about Artist](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Artist%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Artist%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
 | [**Gallery**](docs/Gallery.md) | One domain, up to 5 profiles and 500 prepared records in total | $2,480 | [Ask about Gallery](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Gallery%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Gallery%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
 | [**Platform**](docs/Platform.md) | A scoped pilot with one documented read-only API | From $5,980 | [Ask about Platform](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Platform%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Platform%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
