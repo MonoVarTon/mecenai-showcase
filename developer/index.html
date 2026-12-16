@@ -23,7 +23,7 @@ code{overflow-wrap:anywhere}h1{font-size:clamp(43px,5.2vw,78px)}
 <h1>Give your MCP client an <em>art catalogue.</em></h1>
 <p>Let people search works by title or series. Show a price, keep it on request or mark the piece as sold. Your local JSON files set the rules.</p>
 <div class="actions"><a id="order" class="cta" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20USD%20160&amp;body=Hello%2C%20I%20would%20like%20to%20order%20Mecenai%20Developer.%0D%0AOperating%20system%3A%20%0D%0AMCP%20client%3A%20">Request Developer · $160</a><a href="#package">What's included ↓</a></div>
-<p class="note" id="status">One-time purchase in USD. Orders open by email. No charge when you click. We confirm compatibility and payment details before you pay.</p><p><a href="./help/">Payment problem? Get help →</a></p></div>
+<p class="note" id="status">One-time purchase in USD. Request by email. We’ll check your setup and confirm the purchase details before you pay. Clicking the button won’t charge you.</p><p><a href="./help/">Payment problem? Get help →</a></p></div>
 <div id="sample"><small>Interactive example · 3 sculptures</small>
 <p>Choose a work to preview its price rule.</p>
 <button aria-pressed="true" data-id="tidal-form" data-price="€2,800">Tidal Form<span>Bronze</span></button>
@@ -37,6 +37,8 @@ code{overflow-wrap:anywhere}h1{font-size:clamp(43px,5.2vw,78px)}
 <article><small>03 / Adapt</small><p>Copy the sample profile, edit the works and validate the files. Viewing requests need a compatible HTTPS endpoint and are disabled in the sample.</p></article></div>
 <p>Tested locally on Windows x64 with Python 3.12 and the MCP SDK. Other operating systems and desktop clients require separate checks.</p>
 <details><summary>What does the $160 cover?</summary><p>A privately delivered package with the local server, demo data, installer, diagnostic checks, setup guide and MIT notice. Hosting, the web cabinet, AI credits, website integration and custom support are separate.</p></details>
+<details><summary>How do I get my files?</summary><p id="delivery">Send your operating system and MCP client name to <a href="mailto:hello@mecenai.app">hello@mecenai.app</a>. We’ll confirm compatibility and arrange private delivery by email. Please don’t send passwords, card details or API keys.</p></details>
+<details><summary>What if I’m unsure whether I paid?</summary><p>Check your PayPal activity first. If the payment is pending or completed, don’t pay again. <a href="./help/">Get payment help</a> with your order reference and an optional cropped screenshot.</p></details>
 <details><summary>Can I try the checks with my own catalogue?</summary><p>Start with one public record. Keep private notes out of public text fields. See the <a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/docs/Catalogue.md">catalogue fields</a> and the <a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/docs/Developer.md">tool checklist</a>.</p></details>
 <details><summary>How do I follow new releases?</summary><p>On <a href="https://github.com/MonoVarTon/mecenai-showcase">GitHub</a>, choose Watch, Custom, then Releases. Public release notes are separate from private downloads.</p></details>
 </section></main><footer><a href="mailto:hello@mecenai.app">hello@mecenai.app</a><a href="../">Mecenai · 369 Aether</a></footer>
@@ -50,7 +52,8 @@ document.getElementById('call').textContent='get_price_rule("'+b.dataset.id+'")'
 const checkout='https://mecenai-sales.shaman102418.workers.dev';
 fetch(checkout+'/health',{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)})
 .then(r=>r.ok?r.json():null).then(data=>{
- if(data?.checkout!=='open')return;
+ if(data?.checkout!=='open'||!/^\d+\.\d+\.\d+$/.test(data.version||''))return;
+ document.getElementById('delivery').textContent='After payment is confirmed, download the ZIP from your order page. We also send a private link to your PayPal email. It expires after 24 hours. Keep your order reference for support.';
  const order=document.getElementById('order');
  order.href=checkout+'/';
  order.textContent='Continue to checkout · $160';
