@@ -1,0 +1,44 @@
+![Mecenai. An AI art concierge for artists and galleries.](assets/cover.svg)
+
+# Mecenai · AI art concierge and MCP server
+
+**“What do you have from Silent Lights?”** A collector asks on an artist’s website. The concierge finds works in the series, shows details and links back to the paintings. If the collector wants a viewing, the studio handles the conversation and confirms the appointment.
+
+[**Try it on budzko.art ↗**](https://budzko.art/) · [**Watch the 71-second walkthrough**](https://monovarton.github.io/mecenai-showcase/#film) · [**Request a quote**](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20project%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20project%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A)
+
+Open **Ask about a painting** on Katsiaryna Budzko’s site and try the question above. This is a working studio. Please send contact requests only for genuine enquiries.
+
+[![Recorded reply from the live concierge showing paintings, prices and links](assets/answer.png)](https://budzko.art/)
+
+## Which option fits your project?
+
+| One-time delivery | Scope | USD | Next step |
+| --- | --- | ---: | --- |
+| [**Developer**](docs/Developer.md) | Python package, fictional catalogue and setup guide | $160 | [Ask about Developer](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Developer%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Developer%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
+| [**Artist**](docs/Artist.md) | One profile, one site, up to 100 prepared records | $780 | [Ask about Artist](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Artist%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Artist%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
+| [**Gallery**](docs/Gallery.md) | One domain, up to 5 profiles and 500 prepared records in total | $2,480 | [Ask about Gallery](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Gallery%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Gallery%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
+| [**Platform**](docs/Platform.md) | A scoped pilot with one documented read-only API | From $5,980 | [Ask about Platform](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Platform%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Platform%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
+
+The links open your email app. You can also write to **hello@mecenai.app**. Tell us your website, catalogue size, data format and hosting preference. We confirm scope, payment instructions and handover in writing.
+
+One-time prices cover delivery within the listed scope. Hosting, AI usage, ongoing support and [hosted plans](https://mecenai.app/) are separate. If you need the cabinet, include it in your request so we can confirm access and costs before you order.
+
+## What does the studio control?
+
+| Review drafts and questions | Set availability and pricing |
+| --- | --- |
+| [![Sample dashboard](assets/home.png)](assets/home.png) | [![Sample artwork editor](assets/work.png)](assets/work.png) |
+| [Review a missing answer](assets/questions.png) | [Publish a confirmed version](assets/publish.png) |
+
+The cabinet screens show sample data. The developer download contains the local MCP server. It does not include a hosted account.
+
+## Start here
+
+- **Buying for a studio?** Read the [order and handover guide](docs/Ordering.md) and [catalogue checklist](docs/Catalogue.md).
+- **Installing the server?** Follow the [Python setup guide](docs/INSTALL.md) and [test the five tools](docs/Developer.md).
+- **Evaluating for a platform?** See the [pilot acceptance criteria](docs/Platform.md).
+- **Prefer a local copy of the demo?** [Download the MP4](assets/Mecenai-EN.mp4) and [English captions](assets/captions.vtt).
+
+This public repository contains product documentation and demo media. Downloading it does not install Mecenai. After payment confirmation, the developer package is delivered privately. The development repository and customer catalogues stay private.
+
+**Mecenai** by [369 Aether](https://github.com/MonoVarTon) · [hello@mecenai.app](mailto:hello@mecenai.app)
