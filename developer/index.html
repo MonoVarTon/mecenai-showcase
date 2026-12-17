@@ -19,14 +19,30 @@ code{overflow-wrap:anywhere}h1{font-size:clamp(43px,5.2vw,78px)}
 #invoice{border:1px solid #78e1e1;border-radius:10px;padding:12px 16px;text-decoration:none;color:#86eded;font-weight:600}
 #invoice:hover,#invoice:focus-visible{background:#1c393f}
 @media(max-width:540px){.actions a{width:100%;text-align:center;box-sizing:border-box}}
+#fit{border:0;padding:0;margin:26px 0 0;min-width:0}
+#fit legend{padding:0;font-size:16px;font-weight:bold;margin-bottom:10px}
+#fit select{background:#16252b;color:#fff;border:1px solid #578787;border-radius:9px;padding:13px 36px 13px 12px;font:inherit;font-size:16px;width:100%}
+#fit p{margin:12px 0 0;font-size:16px}
+#fit b{color:#ffd39d}
+.hero>div{min-width:0}
+@media(max-width:870px){.hero{gap:28px}}
 </style></head>
 <body><header><a class="logo" href="../"><span>369</span> Mecenai</a><nav><a href="#package">Package</a><a href="../#plans">All plans</a><a href="https://github.com/MonoVarTon/mecenai-showcase">GitHub ↗</a></nav></header>
 <main>
 <section class="hero"><div><small>Developer &nbsp; / &nbsp; Python 3.12 · stdio</small>
 <h1>Give your MCP client an <em>art catalogue.</em></h1>
 <p>Let people search works by title or series. Show a price, keep it on request or mark the piece as sold. Your local JSON files set the rules.</p>
+<fieldset id="fit"><legend>Who will use the catalogue?</legend>
+<select id="project" aria-label="End project" aria-describedby="scope">
+<option value="single">One creator or a personal project</option>
+<option value="gallery">Gallery or shared catalogue</option>
+<option value="platform">Platform with independent sellers</option>
+</select>
+<p id="scope" aria-live="polite">Developer · <b>$160 USD</b> once. Run the local server yourself on Windows x64 with Python 3.12.</p>
+<noscript><p>For a gallery or platform, <a href="mailto:hello@mecenai.app?subject=Mecenai%20project%20scope">ask about project scope</a> before ordering.</p></noscript>
+</fieldset>
 <div class="actions"><a id="order" class="cta" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20USD%20160&amp;body=Hello%2C%20I%20would%20like%20to%20order%20Mecenai%20Developer.%0D%0AOperating%20system%3A%20%0D%0AMCP%20client%3A%20">Request Developer · $160</a><a id="invoice" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20Invoice%20request%20%7C%20USD%20160&amp;body=Hello%2C%20please%20send%20a%20PayPal%20invoice%20for%20Mecenai%20Developer.%0D%0AStudio%20name%3A%20%0D%0ABilling%20email%3A%20">Request an invoice by email</a></div>
-<p class="note" id="status">One-time purchase in USD. Both options open an email draft. For a studio invoice, include your business name and billing email. No payment is taken here.</p><p><a href="./help/">Payment problem? Get help →</a></p></div>
+<p class="note" id="status" aria-live="polite">One-time purchase in USD. Both options open an email draft. For a studio invoice, include your business name and billing email. No payment is taken here.</p><p><a href="./help/">Payment problem? Get help →</a></p></div>
 <div id="sample"><small>Interactive example · 3 sculptures</small>
 <p>Choose a work to preview its price rule.</p>
 <button aria-pressed="true" data-id="tidal-form" data-price="€2,800">Tidal Form<span>Bronze</span></button>
@@ -39,6 +55,7 @@ code{overflow-wrap:anywhere}h1{font-size:clamp(43px,5.2vw,78px)}
 <article><small>02 / Connect</small><p>Review the test results and copy the generated server entry into a compatible MCP client. Check five tools and the catalogue resource.</p></article>
 <article><small>03 / Adapt</small><p>Copy the sample profile, edit the works and validate the files. Viewing requests need a compatible HTTPS endpoint and are disabled in the sample.</p></article></div>
 <p>Tested locally on Windows x64 with Python 3.12 and the MCP SDK. Other operating systems and desktop clients require separate checks.</p>
+<details><summary>Can my developer set this up for a gallery?</summary><p>Yes. Select the gallery or platform above, even if your own developer will install it. Tell us how many creators share the catalogue, who can edit it and where enquiries should go. We’ll confirm scope and pricing before you order. Installation help is optional.</p></details>
 <details><summary>What does the $160 cover?</summary><p>A privately delivered package with the local server, demo data, installer, diagnostic checks, setup guide and MIT notice. Hosting, the web cabinet, AI credits, website integration and custom support are separate.</p></details>
 <details><summary>How do I get my files?</summary><p id="delivery">Send your operating system and MCP client name to <a href="mailto:hello@mecenai.app">hello@mecenai.app</a>. We’ll confirm compatibility and arrange private delivery by email. Please don’t send passwords, card details or API keys.</p></details>
 <details><summary>What if I’m unsure whether I paid?</summary><p>Check your PayPal activity first. If the payment is pending or completed, don’t pay again. <a href="./help/">Get payment help</a> with your order reference and an optional cropped screenshot.</p></details>
@@ -53,19 +70,43 @@ document.querySelector('output').textContent=b.dataset.price;
 document.getElementById('call').textContent='get_price_rule("'+b.dataset.id+'")';
 });
 const checkout='https://mecenai-sales-live.shaman102418.workers.dev';
-fetch(checkout+'/health',{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)})
-.then(r=>r.ok?r.json():null).then(data=>{
- if(data?.checkout!=='open'||!/^\d+\.\d+\.\d+$/.test(data.version||''))return;
- document.getElementById('delivery').textContent='Direct buyers can download the ZIP on the confirmation page. For direct purchases, we also email a private link to your PayPal address. For invoices, the link goes only to the billing email after full payment. It expires after 24 hours. Keep your order reference for support.';
- const order=document.getElementById('order');
- order.href=checkout+'/';
- order.textContent='Buy with PayPal · $160';
- const invoice=document.getElementById('invoice');
- if(data.invoice==='open'){
-   invoice.href=checkout+'/invoice';
-   invoice.textContent='Request a PayPal invoice';
+const project=document.getElementById('project');
+const order=document.getElementById('order'),invoice=document.getElementById('invoice');
+const statusText=document.getElementById('status'),scope=document.getElementById('scope');
+const delivery=document.getElementById('delivery');
+const original={order:order.href,invoice:invoice.href,status:statusText.textContent,delivery:delivery.cloneNode(true)};
+let service=null;
+function renderOffer(){
+ const single=project.value==='single';
+ const offer=service?.offer;
+ const matched=offer?.sku==='developer'&&offer.currency==='USD'&&offer.amountCents===16000&&offer.billing==='one_time';
+ const online=single&&matched&&service.checkout==='open'&&typeof service.version==='string'&&/^\d+\.\d+\.\d+$/.test(service.version);
+ const billing=online&&service.invoice==='open';
+ delivery.replaceChildren(...original.delivery.cloneNode(true).childNodes);
+ if(!single){
+  const kind=project.value==='gallery'?'Gallery':'Platform';
+  const ask=(intent)=>'mailto:hello@mecenai.app?subject='+encodeURIComponent('Mecenai | '+kind+' | '+intent)+'&body='+encodeURIComponent(
+   'Hello, please confirm scope and pricing for our '+kind.toLowerCase()+'.\r\nNumber of creators: \r\nWho manages the catalogues: \r\nWho receives enquiries: \r\nSelf-install or setup help: \r\n');
+  scope.textContent=kind==='Gallery'?'One team managing artists or exhibitions? Ask for a shared catalogue quote, even if you install it yourself.':'For independent sellers, tell us how each account should manage its catalogue. We’ll review access and delivery with you.';
+  order.href=ask('Project quote');order.textContent='Request a '+kind.toLowerCase()+' quote';
+  invoice.href=ask('Technical questions');invoice.textContent='Ask about integration';
+  statusText.textContent='Both options open an email draft. The $160 Developer price does not cover a team setup. No payment is taken here.';
+  delivery.textContent='We confirm the project scope, delivery method and price in writing before any payment.';
+  return;
  }
-
- document.getElementById('status').textContent='One-time purchase in USD. Pay directly or request a studio invoice. Choose one option per order.';
-}).catch(()=>{});
+ scope.textContent='Developer · $160 USD once. Run the local server yourself on Windows x64 with Python 3.12.';
+ order.href=online?checkout+'/':original.order;
+ order.textContent=online?'Buy with PayPal · $160':'Request Developer · $160';
+ invoice.href=billing?checkout+'/invoice':original.invoice;
+ invoice.textContent=billing?'Request a PayPal invoice':'Request an invoice by email';
+ statusText.textContent=online?(billing?'One-time purchase in USD. Choose one payment method per order.':'Pay directly with PayPal or open an email draft to ask about an invoice.'):original.status;
+ if(online)delivery.textContent='Direct buyers receive a download on the confirmation page and a private link by email. The link expires after 24 hours. '+(billing?'For invoices, the link goes only to the billing address after full payment. ':'')+'Keep your order reference for support.';
+}
+project.addEventListener('change',renderOffer);
+function refreshOffer(){
+ service=null;renderOffer();
+ fetch(checkout+'/health',{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)})
+ .then(r=>r.ok?r.json():null).then(data=>{service=data;renderOffer()}).catch(()=>{service=null;renderOffer()});
+}
+window.addEventListener('pageshow',refreshOffer);
 </script></body></html>

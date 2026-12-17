@@ -6,6 +6,8 @@
 
 Python package, fictional catalogue and setup guide.
 
+[Check your project type](https://monovarton.github.io/mecenai-showcase/developer/#fit) before ordering. If your team is installing for a gallery or independent sellers, choose the end project and ask for a scope review.
+
 [Explore the package](https://monovarton.github.io/mecenai-showcase/developer/?ref=github) · [How ordering works](Ordering.md)
 
 ## What arrives

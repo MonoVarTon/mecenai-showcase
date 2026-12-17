@@ -9,6 +9,10 @@
 3. **Follow the payment instructions in the agreed quote.** There is no checkout in this repository. Never put billing details, passwords, keys or collector information in GitHub. We do not need access to your accounts to prepare a quote.
 4. **Receive and verify.** After payment confirmation, Developer customers receive a private delivery and setup instructions. Implementation customers follow the milestones in their quote. Use the checklist for your package to record what passed and any corrections needed.
 
+## Project type and payment method
+
+Use the [project selector](https://monovarton.github.io/mecenai-showcase/developer/#fit) to describe who will use the catalogue. A studio invoice is a billing option. It does not add profiles, user accounts or integration services to Developer. Gallery and platform enquiries open an email draft for a separate quote.
+
 ## Common questions
 
 **Is the price monthly?** The listed delivery fees are one-time. Hosting, AI usage, third-party tools and [Mecenai’s hosted service](https://mecenai.app/) have their own costs. Confirm who will operate the system after handover.

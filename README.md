@@ -14,6 +14,8 @@ Open **Ask about a painting** on Katsiaryna Budzko’s site and try the question
 
 ## Which option fits your project?
 
+[Choose your project type](https://monovarton.github.io/mecenai-showcase/developer/#fit) to request Developer or discuss a shared catalogue and independent seller accounts.
+
 | One-time delivery | Scope | USD | Next step |
 | --- | --- | ---: | --- |
 | [**Developer**](docs/Developer.md) | Python package, fictional catalogue and setup guide | $160 | [Explore Developer](https://monovarton.github.io/mecenai-showcase/developer/?ref=github) |
