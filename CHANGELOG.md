@@ -7,7 +7,9 @@
 - Built the Windows package twice and verified its signed manifest against the copy downloaded from private storage.
 - Connected through the Python MCP SDK and the app-server included with Codex Desktop. Both clients found five tools and returned the expected public, on-request and sold prices.
 - Tested the signed package with simulated payments and email delivery. A temporary delivery failure retried with the same message key. A simulated refund invalidated the private download.
-- The earlier RC1 passed a separate PayPal Sandbox purchase and refund. These tests used no real customer funds.
+- Completed a virtual PayPal Sandbox purchase and full refund on 0.9.1. Repeated confirmation did not create a second charge. The original link stopped working after the refund.
+- Separately verified delivery to Gmail, downloaded the matching ZIP and installed it on Windows. These tests used no real customer funds.
+- Enabled direct PayPal checkout for Developer at USD 160. Invoice requests, galleries and platforms still use email.
 
 ZIP SHA-256 `ede2a2fb64da9fc7f2d2ca7f785b274445e86d2c8624e99f0e47f8479c5c9457`
 
