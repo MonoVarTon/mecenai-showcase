@@ -1,10 +1,22 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mecenai Developer · A local art catalogue for MCP · $160</title>
-<meta name="description" content="Run a local Python MCP server with your own catalogue. Try three artwork pricing rules and check what comes in the Developer package.">
+<meta name="description" content="Try three price rules for one artist’s catalogue. Get the Python MCP server, MIT source, demo data and setup help for $160 once. Windows x64 and Python 3.12.">
 <link rel="stylesheet" href="../style.css">
 <style>
-.hero{grid-template-columns:1fr 1fr;gap:6%;padding:clamp(42px,6vw,86px) 0}
+.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);grid-template-areas:"intro demo" "offer demo";gap:0 6%;padding:clamp(32px,4vw,68px) 0}
+.intro{grid-area:intro}.intro p{margin-bottom:0;max-width:52ch}
+.offer{grid-area:offer}#sample{grid-area:demo}
+#sample button:hover{border-color:#78e1e1}
+#sample button svg{width:34px;height:42px;flex-shrink:0;stroke:currentColor;stroke-width:1.4;fill:none;stroke-linejoin:round;stroke-linecap:round}
+#sample button[aria-pressed=true] svg{color:#ffd39d}
+#sample .question{color:#f5f3ea;font:clamp(23px,2.2vw,32px)/1.2 Georgia,serif;margin:18px 0 8px}
+#sample .tip{margin:0 0 18px;font-size:16px}
+.offer .links{display:flex;gap:12px 22px;flex-wrap:wrap}
+#benefits{font-size:16px;color:#f5f3ea;margin:10px 0 0}
+#benefits strong{color:#ffd39d}
+#fit,#sample{scroll-margin-top:20px}
+#package .back{display:inline-block;margin-top:22px}
 #sample{background:linear-gradient(145deg,#192d33,#101c23);padding:clamp(16px,3vw,40px);border:1px solid #3d5459;border-radius:20px}
 #sample button{width:100%;font:inherit;text-align:left;border:1px solid transparent;color:#d6e2e5;background:transparent;display:flex;align-items:center;gap:12px;margin-top:8px;cursor:pointer;padding:12px}
 #sample button::before{content:"";width:15px;height:15px;border:1px solid #90a8ac;border-radius:50%;flex-shrink:0}
@@ -14,7 +26,7 @@
 output{display:block;padding:22px 0 0;border-top:1px solid #42606a;margin-top:20px;color:#ffd39d;font:clamp(28px,3vw,44px)/1.2 Georgia,serif}
 #sample code{display:block;color:#9cc9cd;overflow-wrap:anywhere;font-size:14px;margin:18px 0}
 #sample p{margin-bottom:0}.grid{grid-template-columns:repeat(3,1fr)}.grid article{min-width:0}.grid p{margin-bottom:0}
-code{overflow-wrap:anywhere}h1{font-size:clamp(43px,5.2vw,78px)}
+code{overflow-wrap:anywhere}h1{font-size:clamp(39px,4.6vw,68px);text-wrap:balance}
 @media(max-width:870px){.hero,.grid{grid-template-columns:1fr;gap:26px}}
 #invoice{border:1px solid #78e1e1;border-radius:10px;padding:12px 16px;text-decoration:none;color:#86eded;font-weight:600}
 #invoice:hover,#invoice:focus-visible{background:#1c393f}
@@ -25,13 +37,25 @@ code{overflow-wrap:anywhere}h1{font-size:clamp(43px,5.2vw,78px)}
 #fit p{margin:12px 0 0;font-size:16px}
 #fit b{color:#ffd39d}
 .hero>div{min-width:0}
-@media(max-width:870px){.hero{gap:28px}}
+@media(max-width:870px){.hero{gap:24px;grid-template-areas:"intro" "demo" "offer";grid-template-columns:minmax(0,1fr)}#fit{margin:0}#sample button{padding:8px}#sample button svg{height:32px;width:26px}}
+@media(max-width:410px){#sample button{gap:7px;font-size:16px}#sample button span{font-size:12px}#sample button::before{display:none}#fit select{padding-right:18px;font-size:15px}}
+@media(max-width:360px){#sample button span{display:none}}
 </style></head>
 <body><header><a class="logo" href="../"><span>369</span> Mecenai</a><nav><a href="#package">Package</a><a href="../#plans">All plans</a><a href="https://github.com/MonoVarTon/mecenai-showcase">GitHub ↗</a></nav></header>
 <main>
-<section class="hero"><div><small>Developer &nbsp; / &nbsp; Python 3.12 · stdio</small>
-<h1>Give your MCP client an <em>art catalogue.</em></h1>
-<p>Let people search works by title or series. Show a price, keep it on request or mark the piece as sold. Your local JSON files set the rules.</p>
+<section class="hero"><div class="intro"><small>Mecenai Developer &nbsp; / &nbsp; Local MCP server</small>
+<h1>Three sculptures.<br><em>Three price rules.</em></h1>
+<p>Connect one artist’s catalogue to your AI assistant. Set a public price, keep it on request or mark a work sold in your local JSON files. Mecenai gives your MCP client the right answer for each piece.</p>
+<p class="note"><a href="#sample">Try the example</a> &nbsp; · &nbsp; <a href="#fit">See the $160 package</a></p></div>
+<div id="sample"><small>Interactive example · 3 sculptures</small>
+<p class="question">“How much is this piece?”</p>
+<p class="tip">Select a sculpture to see what the catalogue returns.</p>
+<button aria-pressed="true" data-id="tidal-form" data-price="€2,800"><svg viewBox="0 0 36 42" aria-hidden="true"><path d="M8 34C0 26 7 17 16 12Q26 7 24 2C37 9 33 18 23 25Q14 31 22 34ZM12 34C8 20 31 20 24 2"/><path d="M4 35H32V39H4Z"/></svg>Tidal Form<span>Bronze</span></button>
+<button aria-pressed="false" data-id="quiet-stone" data-price="Price on request"><svg viewBox="0 0 36 42" aria-hidden="true"><path d="M5 34L3 22Q2 15 8 11L19 4Q26 1 29 11L33 24L28 34ZM19 4L14 22L23 34M14 22L29 11"/><path d="M4 35H32V39H4Z"/></svg>Quiet Stone<span>Marble</span></button>
+<button aria-pressed="false" data-id="salt-wind" data-price="Sold"><svg viewBox="0 0 36 42" aria-hidden="true"><path d="M11 34C25 24 1 23 5 12Q8 4 25 2Q9 10 23 16Q39 23 23 34ZM17 34Q26 26 16 20Q5 13 17 6"/><path d="M4 35H32V39H4Z"/></svg>Salt Wind<span>Bronze</span></button>
+<code id="call">get_price_rule("tidal-form")</code><output aria-live="polite">€2,800</output>
+<p class="note">Fictional catalogue. This preview runs in your browser. No artwork is for sale here.</p></div>
+<div class="offer">
 <fieldset id="fit"><legend>Who will use the catalogue?</legend>
 <select id="project" aria-label="End project" aria-describedby="scope">
 <option value="single">One creator or a personal project</option>
@@ -41,39 +65,29 @@ code{overflow-wrap:anywhere}h1{font-size:clamp(43px,5.2vw,78px)}
 <p id="scope" aria-live="polite">Developer · <b>$160 USD</b> once. Run the local server yourself on Windows x64 with Python 3.12.</p>
 <noscript><p>For a gallery or platform, <a href="mailto:hello@mecenai.app?subject=Mecenai%20project%20scope">ask about project scope</a> before ordering.</p></noscript>
 </fieldset>
+<p id="benefits"><strong>30 days</strong> of installation help by email and <strong>12 months</strong> of updates. Keep your version. Renew updates for $49 a year only if you choose.</p>
 <div class="actions"><a id="order" class="cta" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20USD%20160&amp;body=Hello%2C%20I%20would%20like%20to%20order%20Mecenai%20Developer.%0D%0AOperating%20system%3A%20%0D%0AMCP%20client%3A%20">Request Developer · $160</a><a id="invoice" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20Invoice%20request%20%7C%20USD%20160&amp;body=Hello%2C%20please%20send%20a%20PayPal%20invoice%20for%20Mecenai%20Developer.%0D%0AStudio%20name%3A%20%0D%0ABilling%20email%3A%20">Request an invoice by email</a></div>
-<p class="note"><a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/CHANGELOG.md">Release notes &amp; tests</a></p>
-<p class="note" id="status" aria-live="polite">One-time purchase in USD. Both options open an email draft. For a studio invoice, include your business name and billing email. No payment is taken here.</p><p><a href="./help/">Payment problem? Get help →</a></p></div>
-<div id="sample"><small>Interactive example · 3 sculptures</small>
-<p>Choose a work to preview its price rule.</p>
-<button aria-pressed="true" data-id="tidal-form" data-price="€2,800">Tidal Form<span>Bronze</span></button>
-<button aria-pressed="false" data-id="quiet-stone" data-price="Price on request">Quiet Stone<span>Marble</span></button>
-<button aria-pressed="false" data-id="salt-wind" data-price="Sold">Salt Wind<span>Bronze</span></button>
-<code id="call">get_price_rule("tidal-form")</code><output aria-live="polite">€2,800</output>
-<p class="note">Fictional catalogue. This preview runs in your browser. No artwork is for sale here.</p></div></section>
+<p class="note" id="status" aria-live="polite">Both options open an email draft. No payment is taken here. For an invoice, include your business name and billing email.</p>
+<div class="note links"><a href="./purchase/">Purchase terms</a><a href="#release-notes">Release notes &amp; tests</a><a href="./help/">Payment help</a></div></div>
+</section>
 <section id="package"><small>Inside the download</small><h2>From ZIP to first query</h2>
 <div class="grid"><article><small>01 / Install</small><p>Extract the Python source and sample catalogue. On Windows x64 with Python 3.12, run <code>py -3.12 start.py</code>. Internet access is needed for dependencies.</p></article>
 <article><small>02 / Connect</small><p>Review the test results and copy the generated server entry into a compatible MCP client. Check five tools and the catalogue resource.</p></article>
 <article><small>03 / Adapt</small><p>Copy the sample profile, edit the works and validate the files. Viewing requests need a compatible HTTPS endpoint and are disabled in the sample.</p></article></div>
-<p>Tested locally on Windows x64 with Python 3.12 and the MCP SDK. Other operating systems and desktop clients require separate checks.</p>
+<p>Use Windows x64 with Python 3.12 and an MCP client that supports stdio. macOS and Linux are still unverified.</p>
 <details><summary>Can my developer set this up for a gallery?</summary><p>Yes. Select the gallery or platform above, even if your own developer will install it. Tell us how many creators share the catalogue, who can edit it and where enquiries should go. We’ll confirm scope and pricing before you order. Installation help is optional.</p></details>
-<details><summary>What does the $160 cover?</summary><p>A privately delivered package with the local server, demo data, installer, diagnostic checks, setup guide and MIT notice. Hosting, the web cabinet, AI credits, website integration and custom support are separate.</p></details>
+<details><summary>What does the $160 cover?</summary><p>You get the Python server and source under MIT, demo data, setup script, diagnostics and guide. Your purchase includes 30 days of installation help by email and 12 months of updates. After that, keep your version or pay $49 for another year of updates. No automatic charges. Hosting, the web cabinet, AI credits and website integration are separate.</p></details>
 <details><summary>How do I get my files?</summary><p id="delivery">Send your operating system and MCP client name to <a href="mailto:hello@mecenai.app">hello@mecenai.app</a>. We’ll confirm compatibility and arrange private delivery by email. Please don’t send passwords, card details or API keys.</p></details>
 <details><summary>What if I’m unsure whether I paid?</summary><p>Check your PayPal activity first. If the payment is pending or completed, don’t pay again. <a href="./help/">Get payment help</a> with your order reference and an optional cropped screenshot.</p></details>
 <details><summary>Can I try the checks with my own catalogue?</summary><p>Start with one public record. Keep private notes out of public text fields. See the <a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/docs/Catalogue.md">catalogue fields</a> and the <a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/docs/Developer.md">tool checklist</a>.</p></details>
 <details id="release-notes"><summary>Release notes &amp; tests</summary>
-<p><strong>Developer 0.9.1-rc.1 · December 17, 2026</strong></p>
-<p>One artist, one local catalogue. Developer is available by request for a one-time payment of $160. Online checkout is paused.</p>
-<p><strong>What changed</strong></p>
-<p>The project selector now routes shared galleries and multi-seller platforms to separate enquiries. We also added a signed release manifest so we can verify the exact archive before installation.</p>
-<p><strong>What we tested</strong></p>
-<p>Two clean Windows runs reproduced the same ZIP and verified its signature. An MCP client using the SDK found five tools. It returned €2,800 for Tidal Form, “price on request” for Quiet Stone and “sold” for Salt Wind.</p>
-<p>In a simulated purchase, a buyer could download the verified ZIP from an email link. After a simulated refund, the same link stopped working.</p>
-<p><strong>Still to verify</strong></p>
-<p>Setup in a desktop MCP app and delivery from a completed checkout to a real inbox.</p>
+<p><strong>Developer 0.9.1 · December 17, 2026</strong></p>
+<p>We built the Windows ZIP twice, compared its SHA-256 checksum and verified the Ed25519 signature on its release manifest. The Python MCP SDK and the MCP client in Codex Desktop’s app-server each found five tools. Both returned €2,800 for Tidal Form, “price on request” for Quiet Stone and “sold” for Salt Wind.</p>
+<p>We also tested the earlier release candidate in PayPal Sandbox. A simulated $160 purchase unlocked the ZIP. Repeating confirmation produced one charge in total. Refunding the test purchase disabled the link.</p>
+<p><a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/CHANGELOG.md">Browse the release history</a></p>
 </details>
 <details><summary>How do I follow new releases?</summary><p>On <a href="https://github.com/MonoVarTon/mecenai-showcase">GitHub</a>, choose Watch, Custom, then Releases. Public release notes are separate from private downloads.</p></details>
-</section></main><footer><a href="mailto:hello@mecenai.app">hello@mecenai.app</a><a href="../">Mecenai · 369 Aether</a></footer>
+<a class="back" href="#fit">Choose your project ↑</a></section></main><footer><a href="mailto:hello@mecenai.app">hello@mecenai.app</a><a href="../">Mecenai · 369 Aether</a></footer>
 <script>
 const buttons=document.querySelectorAll('#sample button');
 buttons.forEach(b=>b.onclick=()=>{
@@ -90,6 +104,7 @@ const original={order:order.href,invoice:invoice.href,status:statusText.textCont
 let service=null;
 function renderOffer(){
  const single=project.value==='single';
+ document.getElementById('benefits').hidden=!single;
  const offer=service?.offer;
  const matched=offer?.sku==='developer'&&offer.currency==='USD'&&offer.amountCents===16000&&offer.billing==='one_time';
  const online=single&&matched&&service.checkout==='open'&&typeof service.version==='string'&&/^\d+\.\d+\.\d+$/.test(service.version);

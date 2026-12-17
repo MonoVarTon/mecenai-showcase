@@ -4,9 +4,13 @@
 
 **“What do you have from Silent Lights?”** A collector asks on an artist’s website. The concierge finds works in the series, shows details and links back to the paintings. If the collector wants a viewing, the studio handles the conversation and confirms the appointment.
 
-[**Developer · $160 · Explore the local MCP package →**](https://monovarton.github.io/mecenai-showcase/developer/?ref=github)
+**Building for one artist?** Try the same question on three sculptures. One costs €2,800, one is priced on request and one is sold. Mecenai reads the rule for each work from your local catalogue.
 
-[Release notes & tests](CHANGELOG.md)
+[**Try the interactive example · Developer $160 once →**](https://monovarton.github.io/mecenai-showcase/developer/?ref=github)
+
+Developer 0.9.1 includes MIT-licensed Python source, a sample catalogue, 30 days of installation help by email and 12 months of updates. Keep your version indefinitely. Another year of updates costs $49 if you opt in. No auto-renewal.
+
+[Windows setup and five tool checks](docs/Developer.md) · [Purchase terms](https://monovarton.github.io/mecenai-showcase/developer/purchase/) · [Release notes & tests](CHANGELOG.md)
 
 Mecenai was developed in Georgia.
 
@@ -27,7 +31,7 @@ Open **Ask about a painting** on Katsiaryna Budzko’s site and try the question
 | [**Gallery**](docs/Gallery.md) | One domain, up to 5 profiles and 500 prepared records in total | $2,480 | [Ask about Gallery](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Gallery%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Gallery%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
 | [**Platform**](docs/Platform.md) | A scoped pilot with one documented read-only API | From $5,980 | [Ask about Platform](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20Platform%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20Platform%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A) |
 
-The links open your email app. You can also write to **hello@mecenai.app**. Tell us your website, catalogue size, data format and hosting preference. We confirm scope, payment instructions and handover in writing.
+Developer opens the interactive package page. Quote links open your email app. You can also write to **hello@mecenai.app**. Tell us your website, catalogue size, data format and hosting preference. We confirm scope, payment instructions and handover in writing.
 
 One-time prices cover delivery within the listed scope. Hosting, AI usage, ongoing support and [hosted plans](https://mecenai.app/) are separate. If you need the cabinet, include it in your request so we can confirm access and costs before you order.
 

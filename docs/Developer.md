@@ -4,7 +4,9 @@
 
 **Developer · $160 USD · one-time**
 
-Python package, fictional catalogue and setup guide.
+Developer 0.9.1 lets your MCP client ask one artist’s catalogue about price and availability. [Compare three sculptures in the browser](https://monovarton.github.io/mecenai-showcase/developer/#sample).
+
+Your purchase includes 30 days of installation help by email and 12 months of updates. Keep your downloaded version indefinitely. You can buy another 12 months of updates for $49. No automatic renewal. [Read the purchase terms](https://monovarton.github.io/mecenai-showcase/developer/purchase/).
 
 [Check your project type](https://monovarton.github.io/mecenai-showcase/developer/#fit) before ordering. If your team is installing for a gallery or independent sellers, choose the end project and ask for a scope review.
 
@@ -14,9 +16,13 @@ Python package, fictional catalogue and setup guide.
 
 A privately delivered Python MCP server for a local stdio client, dependency list, sample profile and catalogue, MIT notice and installation notes. Your developer supplies Python 3.12, an MCP client and the runtime environment. The price covers a prepared, verified package. Website installation, AI credits, cloud accounts, the cabinet and custom support are separate.
 
+## Verified configuration
+
+We verified the release manifest signature and tested five tools with the Python MCP SDK and Codex Desktop’s app-server on Windows. The price checks below matched in both clients. macOS and Linux are unverified.
+
 ## First run
 
-1. Extract the package and follow the [Windows, macOS or Linux instructions](INSTALL.md). On Windows with Python 3.12, run `py -3.12 start.py` in the extracted folder to set up the demo and generate a client configuration.
+1. Verify the ZIP checksum and follow the [Windows setup guide](INSTALL.md). On Windows x64 with Python 3.12 and internet access, run `py -3.12 start.py` in the extracted folder to set up the demo and generate a client configuration.
 2. Configure the client to launch the interpreter in that environment. An idle terminal is normal for stdio.
 3. Run the following checks against the fictional catalogue before using your own records.
 
