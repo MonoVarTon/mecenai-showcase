@@ -126,8 +126,8 @@ function renderOffer(){
  order.href=online?checkout+'/':original.order;
  order.textContent=online?'Buy with PayPal · $160':'Request Developer · $160';
  invoice.href=billing?checkout+'/invoice':original.invoice;
- invoice.textContent=billing?'Request a PayPal invoice':'Request an invoice by email';
- statusText.textContent=online?(billing?'One-time purchase in USD. Choose one payment method per order.':'Pay directly with PayPal or open an email draft to ask about an invoice.'):original.status;
+ invoice.textContent=billing?'Open PayPal invoice · $160':'Request an invoice by email';
+ statusText.textContent=online?(billing?'Pay directly or open a PayPal invoice for your studio. Both cost $160 once for one artist. Choose one method per order.':'Pay directly with PayPal or open an email draft to ask about an invoice.'):original.status;
  if(online)delivery.textContent='Direct buyers receive a download on the confirmation page and a private link by email. The link expires after 24 hours. '+(billing?'For invoices, the link goes only to the billing address after full payment. ':'')+'Keep your order reference for support.';
 }
 project.addEventListener('change',renderOffer);

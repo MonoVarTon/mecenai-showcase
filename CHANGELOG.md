@@ -9,7 +9,10 @@
 - Tested the signed package with simulated payments and email delivery. A temporary delivery failure retried with the same message key. A simulated refund invalidated the private download.
 - Completed a virtual PayPal Sandbox purchase and full refund on 0.9.1. Repeated confirmation did not create a second charge. The original link stopped working after the refund.
 - Separately verified delivery to Gmail, downloaded the matching ZIP and installed it on Windows. These tests used no real customer funds.
-- Enabled direct PayPal checkout for Developer at USD 160. Invoice requests, galleries and platforms still use email.
+- Fixed a browser error when submitting the checkout form. We followed the public Buy with PayPal button to PayPal Live and verified the USD 160 order without taking payment.
+- Added an in-browser PayPal invoice for studios buying the same one-artist package. In Sandbox we paid a USD 160 invoice, verified delivery was queued once and confirmed a full refund blocked access.
+- Bound payment confirmation and cancellation to the order under review. Tested stale forms and repeat clicks. Email retries now reuse the same private link.
+- Gallery and platform quotes are still handled by email.
 
 ZIP SHA-256 `ede2a2fb64da9fc7f2d2ca7f785b274445e86d2c8624e99f0e47f8479c5c9457`
 
