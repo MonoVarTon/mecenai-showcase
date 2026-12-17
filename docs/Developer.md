@@ -12,6 +12,12 @@ Your purchase includes 30 days of installation help by email and 12 months of up
 
 [Explore the package](https://monovarton.github.io/mecenai-showcase/developer/?ref=github) · [How ordering works](Ordering.md)
 
+## Try a request before you integrate
+
+Ask to see **Salt Wind**, then try the same request for **Tidal Form**. Salt Wind is sold, so the catalogue declines the viewing. Tidal Form is listed at €2,800. The sample has no contact destination, so the request cannot reach the artist. Show the visitor a different next step in each case.
+
+[Compare the catalogue entries](https://monovarton.github.io/mecenai-showcase/developer/#sample) · [Check the tool responses](Catalogue-test.md)
+
 ## What arrives
 
 A privately delivered Python MCP server for a local stdio client, dependency list, sample profile and catalogue, MIT notice and installation notes. Your developer supplies Python 3.12, an MCP client and the runtime environment. The price covers a prepared, verified package. Website installation, AI credits, cloud accounts, the cabinet and custom support are separate.
