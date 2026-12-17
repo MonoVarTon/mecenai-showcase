@@ -20,6 +20,8 @@ A privately delivered Python MCP server for a local stdio client, dependency lis
 
 We verified the release manifest signature and tested five tools with the Python MCP SDK and Codex Desktop’s app-server on Windows. The price checks below matched in both clients. macOS and Linux are unverified.
 
+[Read the five-call MCP test](Catalogue-test.md)
+
 ## First run
 
 1. Verify the ZIP checksum and follow the [Windows setup guide](INSTALL.md). On Windows x64 with Python 3.12 and internet access, run `py -3.12 start.py` in the extracted folder to set up the demo and generate a client configuration.
