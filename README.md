@@ -6,6 +6,8 @@
 
 [**Developer · $160 · Explore the local MCP package →**](https://monovarton.github.io/mecenai-showcase/developer/?ref=github)
 
+[Release notes & tests](CHANGELOG.md)
+
 [**Try it on budzko.art ↗**](https://budzko.art/) · [**Watch the 71-second walkthrough**](https://monovarton.github.io/mecenai-showcase/#film) · [**Request a quote**](mailto:hello@mecenai.app?subject=Mecenai%20%7C%20project%20enquiry&body=Hello%2C%20I%20am%20interested%20in%20the%20project%20option.%0D%0AWebsite%20or%20development%20environment%3A%20%0D%0ANumber%20of%20artists%20and%20works%3A%20%0D%0ACatalogue%20format%20or%20API%3A%20%0D%0AHosting%20preference%3A%20%0D%0ACabinet%20access%20needed%3A%20%0D%0A)
 
 Open **Ask about a painting** on Katsiaryna Budzko’s site and try the question above. This is a working studio. Please send contact requests only for genuine enquiries.
