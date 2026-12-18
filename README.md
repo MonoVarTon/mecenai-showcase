@@ -12,7 +12,7 @@
 
 [Watch the 15-second example](https://www.tiktok.com/@369aethers/video/7720304625978559766) · [Compare the four cards](https://www.instagram.com/3_6_9_aether/p/DhDoFmAJQX7/) · [Inspect five MCP calls](docs/Catalogue-test.md)
 
-Developer 0.9.1 includes MIT-licensed Python source, a sample catalogue, 30 days of installation help by email and 12 months of updates. Keep your version indefinitely. Another year of updates costs $49 if you opt in. No auto-renewal.
+Developer 0.9.1 includes MIT-licensed Python source, a sample catalogue, 30 days of installation help by email and 12 months of updates. Keep your version indefinitely. Another year of updates costs $49 if you opt in. No auto-renewal. Release emails and renewal reminders are separate choices at checkout.
 
 [Windows setup and five tool checks](docs/Developer.md) · [Purchase terms](https://monovarton.github.io/mecenai-showcase/developer/purchase/) · [Release notes & tests](CHANGELOG.md)
 

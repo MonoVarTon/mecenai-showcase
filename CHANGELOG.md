@@ -1,5 +1,13 @@
 # Release notes & tests
 
+## December 18, 2026 · Optional renewals and delivery checks
+
+Developer for Windows still costs $160 once. You can now request a private renewal link near the end of your update period. An extra 12 months costs $49. You can keep using the version you downloaded if you skip renewal.
+
+We tested duplicate confirmations, cancellation, an expired session and a refunded renewal using simulated payments. The original purchase remained available after the renewal refund. We also verified delivery of a test email and checked both live checkout forms without charging a card.
+
+The Apple Silicon candidate is still in testing. It is not part of the Windows purchase.
+
 ## December 18, 2026 · Windows release and Apple Silicon preview
 
 The $160 purchase delivers Developer 0.9.1 for Windows x64. We repeated the clean installation and verified all three sample answers. The storefront now distinguishes the software price from demo artwork prices.
