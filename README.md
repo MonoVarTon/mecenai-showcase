@@ -2,6 +2,8 @@
 
 # Mecenai · AI art concierge and MCP server
 
+[Watch the 2:31 walkthrough](https://monovarton.github.io/mecenai-showcase/developer/#watch) · Cloud workspace, example conversation and the separate local MCP package at 1:45.
+
 **“What do you have from Silent Lights?”** A collector asks on an artist’s website. The concierge finds works in the series, shows details and links back to the paintings. If the collector wants a viewing, the studio handles the conversation and confirms the appointment.
 
 **Building for one artist?** Try the same question on three sculptures. One costs €2,800, one is priced on request and one is sold. Mecenai reads the rule for each work from your local catalogue.
