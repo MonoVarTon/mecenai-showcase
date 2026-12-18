@@ -40,14 +40,35 @@ code{overflow-wrap:anywhere}h1{font-size:clamp(39px,4.6vw,68px);text-wrap:balanc
 @media(max-width:870px){.hero{gap:24px;grid-template-areas:"intro" "demo" "offer";grid-template-columns:minmax(0,1fr)}#fit{margin:0}#sample button{padding:8px}#sample button svg{height:32px;width:26px}}
 @media(max-width:410px){#sample button{gap:7px;font-size:16px}#sample button span{font-size:12px}#sample button::before{display:none}#fit select{padding-right:18px;font-size:15px}}
 @media(max-width:360px){#sample button span{display:none}}
+.hero{padding:28px 0 36px;align-items:start}
+h1{font-size:clamp(32px,4vw,60px);margin:12px 0 14px}
+.intro p{margin:8px 0;line-height:1.4}
+.intro .price{margin-top:14px;color:#fff}
+.price strong{font-size:28px;color:#ffd39d}
+.intro .bundle{font-size:16px}
+#fit{margin-top:10px}
+#fit legend{margin-bottom:5px}
+#fit select{padding-block:9px}
+#fit p{margin:7px 0}
+.actions{margin-top:12px;gap:10px}
+#benefits{line-height:1.4}
+#status{margin:10px 0}
+#sample{align-self:center}
+output{font-size:28px;padding-top:14px}
+output::before{content:"Sample answer";display:block;font:14px Arial,sans-serif;color:#c2d4da;margin-bottom:6px}
+.pending .actions,.pending #status{display:none}
+#waiting{display:none}.pending #waiting{display:block}
+@media(max-width:870px){.hero{grid-template-areas:"intro" "offer" "demo";gap:14px}#fit{margin:0}#sample{margin-top:12px}}
 </style></head>
 <body><header><a class="logo" href="../"><span>369</span> Mecenai</a><nav><a href="#package">Package</a><a href="../#plans">All plans</a><a href="https://github.com/MonoVarTon/mecenai-showcase">GitHub ↗</a></nav></header>
 <main>
-<section class="hero"><div class="intro"><small>Mecenai Developer &nbsp; / &nbsp; Local MCP server</small>
-<h1>Three sculptures.<br><em>Three price rules.</em></h1>
-<p>Connect one artist’s catalogue to your AI assistant. Set a public price, keep it on request or mark a work sold in your local JSON files. Mecenai gives your MCP client the right answer for each piece.</p>
-<p class="note"><a href="#sample">Try the example</a> &nbsp; · &nbsp; <a href="#fit">See the $160 package</a></p></div>
-<div id="sample"><small>Interactive example · 3 sculptures</small>
+<section class="hero"><div class="intro"><small>Local MCP server &nbsp; / &nbsp; Windows x64</small>
+<h1>Mecenai Developer</h1>
+<p>Connect one artist’s catalogue to your AI assistant. Let it find artworks, check availability and share only the prices the artist makes public.</p>
+<p class="price"><strong>$160 USD</strong> once · one artist</p>
+<p class="bundle">Download the Python source, setup script and sample catalogue in one ZIP.</p>
+<p class="note"><a href="#sample">Try the catalogue demo</a> &nbsp; · &nbsp; <a href="#package">What’s in the ZIP?</a></p></div>
+<div id="sample"><small>Demo catalogue · fictional artworks</small>
 <p class="question">“How much is this piece?”</p>
 <p class="tip">Select a sculpture to see what the catalogue returns.</p>
 <button aria-pressed="true" data-id="tidal-form" data-price="€2,800"><svg viewBox="0 0 36 42" aria-hidden="true"><path d="M8 34C0 26 7 17 16 12Q26 7 24 2C37 9 33 18 23 25Q14 31 22 34ZM12 34C8 20 31 20 24 2"/><path d="M4 35H32V39H4Z"/></svg>Tidal Form<span>Bronze</span></button>
@@ -55,18 +76,18 @@ code{overflow-wrap:anywhere}h1{font-size:clamp(39px,4.6vw,68px);text-wrap:balanc
 <button aria-pressed="false" data-id="salt-wind" data-price="Sold"><svg viewBox="0 0 36 42" aria-hidden="true"><path d="M11 34C25 24 1 23 5 12Q8 4 25 2Q9 10 23 16Q39 23 23 34ZM17 34Q26 26 16 20Q5 13 17 6"/><path d="M4 35H32V39H4Z"/></svg>Salt Wind<span>Bronze</span></button>
 <code id="call">get_price_rule("tidal-form")</code><output aria-live="polite">€2,800</output>
 <p class="note">Fictional catalogue. This preview runs in your browser. No artwork is for sale here.</p></div>
-<div class="offer">
-<fieldset id="fit"><legend>Who will use the catalogue?</legend>
+<div class="offer"><script>document.currentScript.parentElement.classList.add("pending")</script>
+<fieldset id="fit"><legend>Who is this for?</legend>
 <select id="project" aria-label="End project" aria-describedby="scope">
 <option value="single">One creator or a personal project</option>
 <option value="gallery">Gallery or shared catalogue</option>
 <option value="platform">Platform with independent sellers</option>
 </select>
-<p id="scope" aria-live="polite">Developer · <b>$160 USD</b> once. Run the local server yourself on Windows x64 with Python 3.12.</p>
+<p id="scope" aria-live="polite">Windows x64 · Python 3.12 · MCP client with stdio</p>
 <noscript><p>For a gallery or platform, <a href="mailto:hello@mecenai.app?subject=Mecenai%20project%20scope">ask about project scope</a> before ordering.</p></noscript>
 </fieldset>
 <p id="benefits"><strong>30 days</strong> of installation help by email and <strong>12 months</strong> of updates. Keep your version. Renew updates for $49 a year only if you choose.</p>
-<div class="actions"><a id="order" class="cta" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20USD%20160&amp;body=Hello%2C%20I%20would%20like%20to%20order%20Mecenai%20Developer.%0D%0AOperating%20system%3A%20%0D%0AMCP%20client%3A%20">Request Developer · $160</a><a id="invoice" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20Invoice%20request%20%7C%20USD%20160&amp;body=Hello%2C%20please%20send%20a%20PayPal%20invoice%20for%20Mecenai%20Developer.%0D%0AStudio%20name%3A%20%0D%0ABilling%20email%3A%20">Request an invoice by email</a></div>
+<p class="note" id="waiting" role="status">Checking payment availability…</p><div class="actions"><a id="order" class="cta" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20USD%20160&amp;body=Hello%2C%20I%20would%20like%20to%20order%20Mecenai%20Developer.%0D%0AOperating%20system%3A%20%0D%0AMCP%20client%3A%20">Request Developer · $160</a><a id="invoice" href="mailto:hello@mecenai.app?subject=Mecenai%20Developer%20%7C%20Invoice%20request%20%7C%20USD%20160&amp;body=Hello%2C%20please%20send%20a%20PayPal%20invoice%20for%20Mecenai%20Developer.%0D%0AStudio%20name%3A%20%0D%0ABilling%20email%3A%20">Request an invoice by email</a></div>
 <p class="note" id="status" aria-live="polite">Both options open an email draft. No payment is taken here. For an invoice, include your business name and billing email.</p>
 <div class="note links"><a href="./purchase/">Purchase terms</a><a href="#release-notes">Release notes &amp; tests</a><a href="./help/">Payment help</a></div></div>
 </section>
@@ -74,13 +95,16 @@ code{overflow-wrap:anywhere}h1{font-size:clamp(39px,4.6vw,68px);text-wrap:balanc
 <div class="grid"><article><small>01 / Install</small><p>Extract the Python source and sample catalogue. On Windows x64 with Python 3.12, run <code>py -3.12 start.py</code>. Internet access is needed for dependencies.</p></article>
 <article><small>02 / Connect</small><p>Review the test results and copy the generated server entry into a compatible MCP client. Check five tools and the catalogue resource.</p></article>
 <article><small>03 / Adapt</small><p>Copy the sample profile, edit the works and validate the files. Viewing requests need a compatible HTTPS endpoint and are disabled in the sample.</p></article></div>
-<p>Use Windows x64 with Python 3.12 and an MCP client that supports stdio. macOS and Linux are still unverified.</p>
+<p>Use Windows x64 with Python 3.12 and an MCP client that supports stdio. The $160 checkout delivers Windows only.</p>
+<details id="mac"><summary>Is there a Mac version?</summary><p>We tested a separate preview on Apple Silicon. If you only use a Mac, please wait for the Mac release. Intel Macs and Linux are not supported.</p></details>
 <details><summary>Can my developer set this up for a gallery?</summary><p>Yes. Select the gallery or platform above, even if your own developer will install it. Tell us how many creators share the catalogue, who can edit it and where enquiries should go. We’ll confirm scope and pricing before you order. Installation help is optional.</p></details>
 <details><summary>What does the $160 cover?</summary><p>You get the Python server and source under MIT, demo data, setup script, diagnostics and guide. Your purchase includes 30 days of installation help by email and 12 months of updates. After that, keep your version or pay $49 for another year of updates. No automatic charges. Hosting, the web cabinet, AI credits and website integration are separate.</p></details>
 <details><summary>How do I get my files?</summary><p id="delivery">Send your operating system and MCP client name to <a href="mailto:hello@mecenai.app">hello@mecenai.app</a>. We’ll confirm compatibility and arrange private delivery by email. Please don’t send passwords, card details or API keys.</p></details>
 <details><summary>What if I’m unsure whether I paid?</summary><p>Check your PayPal activity first. If the payment is pending or completed, don’t pay again. <a href="./help/">Get payment help</a> with your order reference and an optional cropped screenshot.</p></details>
 <details><summary>Can I try the checks with my own catalogue?</summary><p>Start with one public record. Keep private notes out of public text fields. See the <a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/docs/Catalogue.md">catalogue fields</a> and the <a href="https://github.com/MonoVarTon/mecenai-showcase/blob/main/docs/Developer.md">tool checklist</a>.</p></details>
 <details id="release-notes"><summary>Release notes &amp; tests</summary>
+<p><strong>December 18, 2026 · Compatibility checks</strong></p>
+<p>We repeated the Windows installation and checked all three demo answers against the MCP server. A separate Apple Silicon preview passed installation, reinstallation and five tool checks on macOS 15.8.3 with Python 3.12.10. We used the MCP SDK. A desktop Mac app still needs testing. The preview is not part of this purchase.</p>
 <p><strong>Developer 0.9.1 · December 17, 2026</strong></p>
 <p>We built the Windows ZIP twice, compared its SHA-256 checksum and verified the Ed25519 signature on its release manifest. The Python MCP SDK and the MCP client in Codex Desktop’s app-server each found five tools. Both returned €2,800 for Tidal Form, “price on request” for Quiet Stone and “sold” for Salt Wind.</p>
 <p>We tested 0.9.1 with a virtual $160 order in PayPal Sandbox. Repeating confirmation produced one charge in total. After a full test refund, the download link stopped working.</p>
@@ -102,9 +126,12 @@ const order=document.getElementById('order'),invoice=document.getElementById('in
 const statusText=document.getElementById('status'),scope=document.getElementById('scope');
 const delivery=document.getElementById('delivery');
 const original={order:order.href,invoice:invoice.href,status:statusText.textContent,delivery:delivery.cloneNode(true)};
-let service=null;
+let service=null, checking=true, revision=0;
 function renderOffer(){
  const single=project.value==='single';
+ document.querySelector('.offer').classList.toggle('pending',checking&&single);
+ document.querySelector('.price').hidden=!single;
+ document.querySelector('.bundle').hidden=!single;
  document.getElementById('benefits').hidden=!single;
  const offer=service?.offer;
  const matched=offer?.sku==='developer'&&offer.currency==='USD'&&offer.amountCents===16000&&offer.billing==='one_time';
@@ -122,19 +149,27 @@ function renderOffer(){
   delivery.textContent='We confirm the project scope, delivery method and price in writing before any payment.';
   return;
  }
- scope.textContent='Developer · $160 USD once. Run the local server yourself on Windows x64 with Python 3.12.';
+ scope.textContent='Windows x64 · Python 3.12 · MCP client with stdio';
  order.href=online?checkout+'/':original.order;
  order.textContent=online?'Buy with PayPal · $160':'Request Developer · $160';
  invoice.href=billing?checkout+'/invoice':original.invoice;
  invoice.textContent=billing?'Open PayPal invoice · $160':'Request an invoice by email';
- statusText.textContent=online?(billing?'Pay directly or open a PayPal invoice for your studio. Both cost $160 once for one artist. Choose one method per order.':'Pay directly with PayPal or open an email draft to ask about an invoice.'):original.status;
+ statusText.textContent=online?(billing?'Choose one method for the same Windows ZIP. Pay directly or open an invoice for your studio.':'Pay directly with PayPal or open an email draft to ask about an invoice.'):original.status;
  if(online)delivery.textContent='Direct buyers receive a download on the confirmation page and a private link by email. The link expires after 24 hours. '+(billing?'For invoices, the link goes only to the billing address after full payment. ':'')+'Keep your order reference for support.';
 }
 project.addEventListener('change',renderOffer);
-function refreshOffer(){
- service=null;renderOffer();
- fetch(checkout+'/health',{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)})
- .then(r=>r.ok?r.json():null).then(data=>{service=data;renderOffer()}).catch(()=>{service=null;renderOffer()});
+async function refreshOffer(){
+ const request=++revision;
+ checking=true;service=null;renderOffer();
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),5000);
+ try{
+  const r=await fetch(checkout+'/health',{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:controller.signal});
+  const result=r.ok?await r.json():null;
+  if(request===revision)service=result;
+ }catch{if(request===revision)service=null}
+ finally{clearTimeout(timer);if(request===revision){checking=false;renderOffer()}}
 }
+document.querySelector('a[href="#release-notes"]').addEventListener('click',()=>{document.getElementById('release-notes').open=true});
 window.addEventListener('pageshow',refreshOffer);
 </script></body></html>

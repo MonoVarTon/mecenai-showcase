@@ -1,5 +1,11 @@
 # Release notes & tests
 
+## December 18, 2026 · Windows release and Apple Silicon preview
+
+The $160 purchase delivers Developer 0.9.1 for Windows x64. We repeated the clean installation and verified all three sample answers. The storefront now distinguishes the software price from demo artwork prices.
+
+A separate preview passed two setup runs and five MCP tool checks on macOS 15.8.3 (Apple Silicon, Python 3.12.10) via stdio. Desktop app testing on Mac is pending. The Mac preview is not included in checkout. Intel Macs and Linux are unsupported.
+
 ## Developer 0.9.1 · December 17, 2026
 
 [Try the three price rules](https://monovarton.github.io/mecenai-showcase/developer/#sample) · [What the $160 package covers](https://monovarton.github.io/mecenai-showcase/developer/purchase/)
